@@ -2,7 +2,7 @@
 
 An interactive dashboard on Pakistan's mobile operators before and after the Telenor-Ufone merger, built from public data.
 
-**Live dashboard:** coming soon
+**Live dashboard:** https://szanalytics-telcometrics.streamlit.app
 
 ![Dashboard overview](reports/dashboard.png)
 

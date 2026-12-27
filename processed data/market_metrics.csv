@@ -1,0 +1,989 @@
+﻿metric,frequency,period,period_end,series,technology,value,unit,note,source_file
+broadband_penetration,annual,2018-19,2019-06-30,Penetration,,32.55,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,annual,2019-20,2020-06-30,Penetration,,37.4,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,annual,2020-21,2021-06-30,Penetration,,44.9,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,annual,2021-22,2022-06-30,Penetration,,51.0,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,annual,2022-23,2023-06-30,Penetration,,53.6,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,annual,2023-24,2024-06-30,Penetration,,57.0,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,annual,2024-25,2025-06-30,Penetration,,60.61,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,annual,2025-26,2026-06-30,Penetration,,65.13,percent,,broadband/Annually/annual-broadband-penetra.csv
+broadband_penetration,monthly,Dec-25,2025-12-31,Penetration,,61.97,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Jan-26,2026-01-31,Penetration,,63.01,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Feb-26,2026-02-28,Penetration,,63.96,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Mar-26,2026-03-31,Penetration,,64.15,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Apr-26,2026-04-30,Penetration,,64.43,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,May-26,2026-05-31,Penetration,,64.53,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Jun-26,2026-06-30,Penetration,,65.13,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Jul-26,2026-07-31,Penetration,,65.8,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Aug-26,2026-08-31,Penetration,,65.92,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Sep-26,2026-09-30,Penetration,,65.96,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Oct-26,2026-10-31,Penetration,,66.1,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_penetration,monthly,Nov-26,2026-11-30,Penetration,,66.41,percent,,broadband/Monthly/monthly-broadband-penetr.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,3G4GLTE(Fixed),,28440.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,DSL,,1614418.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,EvDO,,256816.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,FTTH,,102370.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,HFC,,54854.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,Mobile BB,,69430621.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,Total,,71524570.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2018-19,2019-06-30,WiMax,,37051.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,3G4GLTE(Fixed),,261642.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,DSL,,1396125.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,EvDO,,268890.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,FTTH,,136852.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,HFC,,20687.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,Mobile BB,,81704913.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,Total,,83799088.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2019-20,2020-06-30,WiMax,,9979.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,3G4GLTE(Fixed),,568686.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,DSL,,1468200.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,EvDO,,272288.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,FTTH,,514025.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,HFC,,23811.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,Mobile BB,,99852907.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,Total,,102699967.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2020-21,2021-06-30,WiMax,,50.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,3G4GLTE(Fixed),,625599.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,DSL,,1465794.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,EvDO,,226320.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,FTTH,,674119.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,HFC,,18141.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,Mobile BB,,115750855.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,Total,,118760912.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2021-22,2022-06-30,WiMax,,84.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,3G4GLTE(Fixed),,672043.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,DSL,,1355230.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,EvDO,,202264.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,FTTH,,937767.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,HFC,,17874.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,Mobile BB,,124385917.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,Total,,127571489.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2022-23,2023-06-30,WiMax,,394.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,3G4GLTE(Fixed),,541578.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,DSL,,1201639.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,EvDO,,128898.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,FTTH,,1622056.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,HFC,,18239.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,Mobile BB,,134788860.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,Total,,138301270.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2023-24,2024-06-30,WiMax,,0.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,3G4GLTE(Fixed),,577089.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,DSL,,1002418.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,EvDO,,59669.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,FTTH,,2102716.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,HFC,,19369.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,Mobile BB,,146048816.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,Total,,149810077.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2024-25,2025-06-30,WiMax,,0.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,3G4GLTE(Fixed),,582398.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,DSL,,848405.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,EvDO,,37931.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,FTTH,,2880888.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,HFC,,14181.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,Mobile BB,,159813442.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,Total,,164177245.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,annual,2025-26,2026-06-30,WiMax,,0.0,subscribers,,broadband/Annually/annual-broadband-subscri.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,3G4GLTE(Fixed),,580081.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,DSL,,933691.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,EvDO,,55254.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,FTTH,,2508689.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,HFC,,19593.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,Mobile BB,,150588607.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,Total,,154685916.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Dec-25,2025-12-31,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,3G4GLTE(Fixed),,581241.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,DSL,,920020.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,EvDO,,54907.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,FTTH,,2648620.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,HFC,,19631.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,Mobile BB,,153325853.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,Total,,157550273.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jan-26,2026-01-31,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,3G4GLTE(Fixed),,581242.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,DSL,,920020.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,EvDO,,54907.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,FTTH,,2694904.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,HFC,,19631.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,Mobile BB,,155930651.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,Total,,160201356.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Feb-26,2026-02-28,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,3G4GLTE(Fixed),,583569.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,DSL,,920020.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,EvDO,,54907.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,FTTH,,2743802.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,HFC,,19707.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,Mobile BB,,156640406.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,Total,,160962410.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Mar-26,2026-03-31,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,3G4GLTE(Fixed),,584736.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,DSL,,878902.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,EvDO,,39822.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,FTTH,,2799086.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,HFC,,14321.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,Mobile BB,,157575969.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,Total,,161892836.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Apr-26,2026-04-30,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,3G4GLTE(Fixed),,583566.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,DSL,,862612.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,EvDO,,39796.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,FTTH,,2814779.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,HFC,,14282.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,Mobile BB,,158093439.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,Total,,162408474.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,May-26,2026-05-31,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,3G4GLTE(Fixed),,582398.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,DSL,,848405.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,EvDO,,37931.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,FTTH,,2880888.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,HFC,,14181.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,Mobile BB,,159813442.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,Total,,164177245.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jun-26,2026-06-30,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,3G4GLTE(Fixed),,581233.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,DSL,,830722.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,EvDO,,34500.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,FTTH,,2946773.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,HFC,,14298.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,Mobile BB,,161707984.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,Total,,166115510.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Jul-26,2026-07-31,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,3G4GLTE(Fixed),,580070.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,DSL,,814687.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,EvDO,,29763.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,FTTH,,3006095.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,HFC,,14523.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,Mobile BB,,162293976.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,Total,,166739114.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Aug-26,2026-08-31,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,3G4GLTE(Fixed),,225266.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,DSL,,799251.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,EvDO,,15511.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,FTTH,,3458292.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,HFC,,14499.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,Mobile BB,,162586490.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,Total,,167099309.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Sep-26,2026-09-30,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,3G4GLTE(Fixed),,245288.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,DSL,,775356.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,EvDO,,16462.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,FTTH,,4033538.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,HFC,,13047.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,Mobile BB,,162683698.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,Total,,167767389.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Oct-26,2026-10-31,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,3G4GLTE(Fixed),,248131.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,DSL,,761248.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,EvDO,,15387.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,FTTH,,4074545.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,HFC,,13082.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,Mobile BB,,163682749.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,Total,,168795142.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+broadband_subscribers_by_tech,monthly,Nov-26,2026-11-30,WiMax,,0.0,subscribers,,broadband/Monthly/monthly-broadband-subscr.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,Multinet,,19367.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,NTC,,113741.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,Nayatel,,81293.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,Optix Pakistan,,10088.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,Others,,5831.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,PTCL,,2243703.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,SCO,,55169.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,Total,,2541098.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2018-19,2019-06-30,Transworld,,11906.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,Multinet,,18355.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,NTC,,115323.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,Nayatel,,86065.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,Optix Pakistan,,15153.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,Others,,7004.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,PTCL,,2120223.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,SCO,,53530.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,Total,,2434625.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2019-20,2020-06-30,Transworld,,18972.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,Multinet,,18455.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,NTC,,115219.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,Nayatel,,86065.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,Optix Pakistan,,17374.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,Others,,7209.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,PTCL,,2159799.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,SCO,,47887.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,Total,,2484170.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2020-21,2021-06-30,Transworld,,32162.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,Multinet,,18743.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,NTC,,117300.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,Nayatel,,86064.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,Optix Pakistan,,21397.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,Others,,11725.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,PTCL,,2178689.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,SCO,,50219.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,Total,,2526411.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2021-22,2022-06-30,Transworld,,42274.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,Multinet,,19041.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,NTC,,117294.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,Nayatel,,86064.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,Optix Pakistan,,25750.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,Others,,11703.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,PTCL,,2137519.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,SCO,,50219.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,Total,,2516657.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2022-23,2023-06-30,Transworld,,69067.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,Multinet,,19952.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,NTC,,113088.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,Nayatel,,86064.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,Optix Pakistan,,27586.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,Others,,11974.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,PTCL,,2146198.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,SCO,,50219.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,Total,,2524148.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2023-24,2024-06-30,Transworld,,69067.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,Multinet,,21649.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,NTC,,112335.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,Nayatel,,127725.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,Optix Pakistan,,26895.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,Others,,60441.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,PTCL,,2062655.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,SCO,,54649.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,Total,,2548340.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2024-25,2025-06-30,Transworld,,81991.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,Multinet,,20927.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,NTC,,113606.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,Nayatel,,132955.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,Optix Pakistan,,26895.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,Others,,5157.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,PTCL,,2007223.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,SCO,,48692.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,Total,,2465464.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+fixed_line_subscribers,annual,2025-26,2026-06-30,Transworld,,110009.0,subscribers,,FLL/Anually/annual-fll-subscribers.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Connect Communications (Pvt.) Limited,FTTH,286768.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Cyber Internet Services,FTTH,743618.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Galaxy Technology (Pvt.) Limited,FTTH,97383.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Nayatel,FTTH,256642.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Optix Pakistan,FTTH,41206.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Others,FTTH,1157459.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,PTCL,FTTH,1015454.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Prime Networks,FTTH,98803.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,SCO,FTTH,48942.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Total,FTTH,4074545.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Transworld,FTTH,119000.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+ftth_subscribers_by_provider,monthly,Nov-26,2026-11-30,Wancom,FTTH,209270.0,subscribers,,FTTH/operator wise/ftth-subscribers-operato.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Jazz,3G,13105991.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Jazz,4G,11116723.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,SCO,3G,218056.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,SCO,4G,280427.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Telenor,3G,8174090.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Telenor,4G,6461948.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Ufone,3G,7015450.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Ufone,4G,1886342.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Zong,3G,8513297.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2018-19,2019-06-30,Zong,4G,12658298.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Jazz,3G,10817354.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Jazz,4G,19062961.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,SCO,3G,206714.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,SCO,4G,354246.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Telenor,3G,6943365.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Telenor,4G,10925407.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Ufone,3G,5469935.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Ufone,4G,3881919.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Zong,3G,6535035.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2019-20,2020-06-30,Zong,4G,17507977.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Jazz,3G,7765440.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Jazz,4G,30692639.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,SCO,3G,216339.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,SCO,4G,862012.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Telenor,3G,5149346.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Telenor,4G,17114190.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Ufone,3G,4399477.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Ufone,4G,6134544.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Zong,3G,4394070.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2020-21,2021-06-30,Zong,4G,23124851.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Jazz,3G,5947117.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Jazz,4G,38039072.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,SCO,3G,145106.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,SCO,4G,1212385.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Telenor,3G,3542134.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Telenor,4G,21831205.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Ufone,3G,3509918.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Ufone,4G,9419887.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Zong,3G,3197188.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2021-22,2022-06-30,Zong,4G,28906843.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Jazz,3G,4375109.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Jazz,4G,42356241.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,SCO,3G,122226.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,SCO,4G,1346967.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Telenor,3G,2280919.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Telenor,4G,23560367.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Ufone,3G,2687344.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Ufone,4G,12778886.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Zong,3G,2526087.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2022-23,2023-06-30,Zong,4G,32492740.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Jazz,3G,3041525.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Jazz,4G,47295057.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,SCO,3G,106503.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,SCO,4G,1535939.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Telenor,3G,1588111.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Telenor,4G,24680750.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Ufone,3G,2238854.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Ufone,4G,15652476.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Zong,3G,1983907.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2023-24,2024-06-30,Zong,4G,36665738.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Jazz,3G,0.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Jazz,4G,54552540.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,SCO,3G,88105.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,SCO,4G,1703503.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Telenor,3G,1067372.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Telenor,4G,26614751.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Ufone,3G,1824237.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Ufone,4G,17795552.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Zong,3G,1718803.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2024-25,2025-06-30,Zong,4G,40683953.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Jazz,3G,0.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Jazz,4G,58132803.0,subscribers,,NGMS/annual/annual-jazz-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,SCO,3G,77885.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,SCO,4G,1970501.0,subscribers,,NGMS/annual/annual-sco-3g-4g-subscri.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Telenor,3G,724538.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Telenor,4G,29691283.0,subscribers,,NGMS/annual/annual-telenor-3g-4g-sub.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Ufone,3G,858953.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Ufone,4G,21687745.0,subscribers,,NGMS/annual/annual-ufone-3g-4g-subsc.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Zong,3G,1634059.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,annual,2025-26,2026-06-30,Zong,4G,45035675.0,subscribers,,NGMS/annual/annual-zong-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Nov-25,2025-11-30,Telenor,3G,932904.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Nov-25,2025-11-30,Telenor,4G,26928434.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Jazz,4G,55528640.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,SCO,3G,81513.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,SCO,4G,1878239.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Telenor,3G,888182.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Telenor,4G,27425373.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Ufone,3G,1073089.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Ufone,4G,19708755.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Zong,3G,1654232.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Dec-25,2025-12-31,Zong,4G,42350584.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Jazz,4G,55979821.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,SCO,3G,80982.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,SCO,4G,1889746.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Telenor,3G,622499.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Telenor,4G,28753052.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Ufone,3G,1058806.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Ufone,4G,20252230.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Zong,3G,1622891.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jan-26,2026-01-31,Zong,4G,43065826.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Jazz,4G,56713013.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,SCO,3G,81028.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,SCO,4G,1915755.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Telenor,3G,632223.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Telenor,4G,29599062.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Ufone,3G,1112107.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Ufone,4G,20588498.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Zong,3G,1621018.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Feb-26,2026-02-28,Zong,4G,43667947.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Jazz,4G,57114772.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,SCO,3G,80267.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,SCO,4G,1927603.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Telenor,3G,631195.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Telenor,4G,29797006.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Ufone,3G,1029602.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Ufone,4G,20821403.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Zong,3G,1611259.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Mar-26,2026-03-31,Zong,4G,43627299.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Jazz,4G,57483631.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,SCO,3G,80010.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,SCO,4G,1942787.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Telenor,3G,835701.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Telenor,4G,29471684.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Ufone,3G,1075746.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Ufone,4G,20934711.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Zong,3G,1626582.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Apr-26,2026-04-30,Zong,4G,44125117.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Jazz,4G,57684054.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,SCO,3G,78879.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,SCO,4G,1959585.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Telenor,3G,770722.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Telenor,4G,29489793.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Ufone,3G,920419.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Ufone,4G,21209949.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Zong,3G,1622321.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,May-26,2026-05-31,Zong,4G,44357717.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Jazz,4G,58132803.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,SCO,3G,77885.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,SCO,4G,1970501.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Telenor,3G,724538.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Telenor,4G,29691283.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Ufone,3G,858953.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Ufone,4G,21687745.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Zong,3G,1634059.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jun-26,2026-06-30,Zong,4G,45035675.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Jazz,4G,58805000.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,SCO,3G,77307.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,SCO,4G,1990388.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Telenor,3G,672507.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Telenor,4G,29998636.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Ufone,3G,752948.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Ufone,4G,22105814.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Zong,3G,1647266.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Jul-26,2026-07-31,Zong,4G,45658118.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Jazz,4G,59262883.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,SCO,3G,70201.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,SCO,4G,1941104.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Telenor,3G,569446.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Telenor,4G,29975787.0,subscribers,,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Ufone,3G,614531.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Ufone,4G,22379768.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Zong,3G,1645966.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Aug-26,2026-08-31,Zong,4G,45834290.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Jazz,4G,59515027.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,SCO,3G,67614.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,SCO,4G,1946764.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Telenor,3G,,subscribers,Merged into Ufone from Sep-26,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Telenor,4G,,subscribers,Merged into Ufone from Sep-26,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Ufone,3G,1079878.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Ufone,4G,52538056.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Zong,3G,1623072.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Sep-26,2026-09-30,Zong,4G,45816079.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Jazz,4G,59673996.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,SCO,3G,65179.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,SCO,4G,1936262.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Telenor,3G,,subscribers,Merged into Ufone from Sep-26,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Telenor,4G,,subscribers,Merged into Ufone from Sep-26,NGMS/monthly/monthly-telenor-3g-4g-su.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Ufone,3G,961938.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Ufone,4G,52592902.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Zong,3G,1584633.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Oct-26,2026-10-31,Zong,4G,45868788.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,Jazz,3G,0.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,Jazz,4G,60111088.0,subscribers,,NGMS/monthly/monthly-jazz-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,SCO,3G,64788.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,SCO,4G,1954275.0,subscribers,,NGMS/monthly/monthly-sco-3g-4g-subscr.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,Ufone,3G,869211.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,Ufone,4G,52923643.0,subscribers,,NGMS/monthly/monthly-ufone-3g-4g-subs.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,Zong,3G,1561661.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_by_generation,monthly,Nov-26,2026-11-30,Zong,4G,46198083.0,subscribers,,NGMS/monthly/monthly-zong-3g-4g-subsc.csv
+mobile_broadband_penetration,annual,2018-19,2019-06-30,Penetration,,31.6,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,annual,2019-20,2020-06-30,Penetration,,36.5,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,annual,2020-21,2021-06-30,Penetration,,43.7,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,annual,2021-22,2022-06-30,Penetration,,49.7,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,annual,2022-23,2023-06-30,Penetration,,52.3,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,annual,2023-24,2024-06-30,Penetration,,55.6,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,annual,2024-25,2025-06-30,Penetration,,59.08,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,annual,2025-26,2026-06-30,Penetration,,63.39,percent,,NGMS/annual/annual-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Nov-25,2025-11-30,Penetration,,59.46,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Dec-25,2025-12-31,Penetration,,60.32,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Jan-26,2026-01-31,Penetration,,61.32,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Feb-26,2026-02-28,Penetration,,62.3,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Mar-26,2026-03-31,Penetration,,62.44,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Apr-26,2026-04-30,Penetration,,62.71,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,May-26,2026-05-31,Penetration,,62.82,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Jun-26,2026-06-30,Penetration,,63.29,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Jul-26,2026-07-31,Penetration,,64.0,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Aug-26,2026-08-31,Penetration,,64.17,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Sep-26,2026-09-30,Penetration,,64.18,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_penetration,monthly,Oct-26,2026-10-31,Penetration,,64.1,percent,,NGMS/monthly/monthly-ngms-penetration.csv
+mobile_broadband_subscribers,annual,2018-19,2019-06-30,Jazz,,24222714.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2018-19,2019-06-30,SCO,,498483.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2018-19,2019-06-30,Telenor,,14636038.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2018-19,2019-06-30,Total,,69430622.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2018-19,2019-06-30,Ufone,,8901792.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2018-19,2019-06-30,Zong,,21171595.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2019-20,2020-06-30,Jazz,,29880315.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2019-20,2020-06-30,SCO,,560960.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2019-20,2020-06-30,Telenor,,17868772.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2019-20,2020-06-30,Total,,81704913.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2019-20,2020-06-30,Ufone,,9351854.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2019-20,2020-06-30,Zong,,24043012.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2020-21,2021-06-30,Jazz,,38458078.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2020-21,2021-06-30,SCO,,1078351.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2020-21,2021-06-30,Telenor,,22263536.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2020-21,2021-06-30,Total,,99852907.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2020-21,2021-06-30,Ufone,,10534021.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2020-21,2021-06-30,Zong,,27518921.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2021-22,2022-06-30,Jazz,,43986189.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2021-22,2022-06-30,SCO,,1357491.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2021-22,2022-06-30,Telenor,,25373339.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2021-22,2022-06-30,Total,,115750855.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2021-22,2022-06-30,Ufone,,12929805.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2021-22,2022-06-30,Zong,,32104031.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2022-23,2023-06-30,Jazz,,46731350.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2022-23,2023-06-30,SCO,,1469193.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2022-23,2023-06-30,Telenor,,25700317.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2022-23,2023-06-30,Total,,124385917.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2022-23,2023-06-30,Ufone,,15466230.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2022-23,2023-06-30,Zong,,35018827.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2023-24,2024-06-30,Jazz,,50336582.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2023-24,2024-06-30,SCO,,1642442.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2023-24,2024-06-30,Telenor,,26268861.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2023-24,2024-06-30,Total,,134788860.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2023-24,2024-06-30,Ufone,,17891330.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2023-24,2024-06-30,Zong,,38649645.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2024-25,2025-06-30,Jazz,,54552540.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2024-25,2025-06-30,SCO,,1791608.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2024-25,2025-06-30,Telenor,,27682123.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2024-25,2025-06-30,Total,,146048816.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2024-25,2025-06-30,Ufone,,19619789.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2024-25,2025-06-30,Zong,,42402756.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2025-26,2026-06-30,Jazz,,58132803.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2025-26,2026-06-30,SCO,,2048386.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2025-26,2026-06-30,Telenor,,30415821.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2025-26,2026-06-30,Total,,159813442.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2025-26,2026-06-30,Ufone,,22546698.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,annual,2025-26,2026-06-30,Zong,,46669734.0,subscribers,,NGMS/annual/annual-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Dec-25,2025-12-31,Jazz,,55528640.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Dec-25,2025-12-31,SCO,,1959752.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Dec-25,2025-12-31,Telenor,,28313555.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Dec-25,2025-12-31,Total,,150588607.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Dec-25,2025-12-31,Ufone,,20781844.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Dec-25,2025-12-31,Zong,,44004816.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jan-26,2026-01-31,Jazz,,55979821.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jan-26,2026-01-31,SCO,,1970728.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jan-26,2026-01-31,Telenor,,29375551.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jan-26,2026-01-31,Total,,153325853.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jan-26,2026-01-31,Ufone,,21311036.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jan-26,2026-01-31,Zong,,44688717.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Feb-26,2026-02-28,Jazz,,56713013.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Feb-26,2026-02-28,SCO,,1996783.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Feb-26,2026-02-28,Telenor,,30231285.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Feb-26,2026-02-28,Total,,155930651.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Feb-26,2026-02-28,Ufone,,21700605.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Feb-26,2026-02-28,Zong,,45288965.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Mar-26,2026-03-31,Jazz,,57114772.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Mar-26,2026-03-31,SCO,,2007870.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Mar-26,2026-03-31,Telenor,,30428201.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Mar-26,2026-03-31,Total,,156640406.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Mar-26,2026-03-31,Ufone,,21851005.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Mar-26,2026-03-31,Zong,,45238558.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Apr-26,2026-04-30,Jazz,,57483631.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Apr-26,2026-04-30,SCO,,2022797.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Apr-26,2026-04-30,Telenor,,30307385.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Apr-26,2026-04-30,Total,,157575969.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Apr-26,2026-04-30,Ufone,,22010457.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Apr-26,2026-04-30,Zong,,45751699.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,May-26,2026-05-31,Jazz,,57684054.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,May-26,2026-05-31,SCO,,2038464.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,May-26,2026-05-31,Telenor,,30260515.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,May-26,2026-05-31,Total,,158093439.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,May-26,2026-05-31,Ufone,,22130368.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,May-26,2026-05-31,Zong,,45980038.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jun-26,2026-06-30,Jazz,,58132803.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jun-26,2026-06-30,SCO,,2048386.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jun-26,2026-06-30,Telenor,,30415821.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jun-26,2026-06-30,Total,,159813442.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jun-26,2026-06-30,Ufone,,22546698.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jun-26,2026-06-30,Zong,,46669734.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jul-26,2026-07-31,Jazz,,58805000.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jul-26,2026-07-31,SCO,,2067695.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jul-26,2026-07-31,Telenor,,30671143.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jul-26,2026-07-31,Total,,161707984.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jul-26,2026-07-31,Ufone,,22858762.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Jul-26,2026-07-31,Zong,,47305384.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Aug-26,2026-08-31,Jazz,,59262883.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Aug-26,2026-08-31,SCO,,2011305.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Aug-26,2026-08-31,Telenor,,30545233.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Aug-26,2026-08-31,Total,,162293976.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Aug-26,2026-08-31,Ufone,,22994299.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Aug-26,2026-08-31,Zong,,47480256.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Sep-26,2026-09-30,Jazz,,59515027.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Sep-26,2026-09-30,SCO,,2014378.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Sep-26,2026-09-30,Telenor,,,subscribers,Merged into Ufone from Sep-26,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Sep-26,2026-09-30,Total,,162586490.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Sep-26,2026-09-30,Ufone,,53617934.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Sep-26,2026-09-30,Zong,,47439151.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Oct-26,2026-10-31,Jazz,,59673996.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Oct-26,2026-10-31,SCO,,2001441.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Oct-26,2026-10-31,Telenor,,,subscribers,Merged into Ufone from Sep-26,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Oct-26,2026-10-31,Total,,162683698.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Oct-26,2026-10-31,Ufone,,53554840.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Oct-26,2026-10-31,Zong,,47453421.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Nov-26,2026-11-30,Jazz,,60111088.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Nov-26,2026-11-30,SCO,,2019063.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Nov-26,2026-11-30,Telenor,,,subscribers,Merged into Ufone from Sep-26,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Nov-26,2026-11-30,Total,,163682749.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Nov-26,2026-11-30,Ufone,,53792854.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_broadband_subscribers,monthly,Nov-26,2026-11-30,Zong,,47759744.0,subscribers,,NGMS/monthly/monthly-ngms-subscribers.csv
+mobile_data_usage,annual,2018-19,2019-06-30,Jazz,,608.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2018-19,2019-06-30,SCO,,8.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2018-19,2019-06-30,Telenor,,456.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2018-19,2019-06-30,Total,,2493.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2018-19,2019-06-30,Ufone,,134.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2018-19,2019-06-30,Zong,,1287.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2019-20,2020-06-30,Jazz,,1304.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2019-20,2020-06-30,SCO,,11.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2019-20,2020-06-30,Telenor,,792.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2019-20,2020-06-30,Total,,4510.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2019-20,2020-06-30,Ufone,,188.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2019-20,2020-06-30,Zong,,2215.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2020-21,2021-06-30,Jazz,,2326.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2020-21,2021-06-30,SCO,,31.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2020-21,2021-06-30,Telenor,,1253.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2020-21,2021-06-30,Total,,6855.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2020-21,2021-06-30,Ufone,,264.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2020-21,2021-06-30,Zong,,2979.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2021-22,2022-06-30,Jazz,,3084.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2021-22,2022-06-30,SCO,,46.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2021-22,2022-06-30,Telenor,,1710.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2021-22,2022-06-30,Total,,8970.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2021-22,2022-06-30,Ufone,,483.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2021-22,2022-06-30,Zong,,3647.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2022-23,2023-06-30,Jazz,,3687.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2022-23,2023-06-30,SCO,,49.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2022-23,2023-06-30,Telenor,,1939.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2022-23,2023-06-30,Total,,10850.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2022-23,2023-06-30,Ufone,,1012.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2022-23,2023-06-30,Zong,,4163.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2023-24,2024-06-30,Jazz,,4502.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2023-24,2024-06-30,SCO,,64.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2023-24,2024-06-30,Telenor,,2159.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2023-24,2024-06-30,Total,,13021.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2023-24,2024-06-30,Ufone,,1554.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2023-24,2024-06-30,Zong,,4742.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2024-25,2025-06-30,Jazz,,5039.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2024-25,2025-06-30,SCO,,90.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2024-25,2025-06-30,Telenor,,2250.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2024-25,2025-06-30,Total,,14153.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2024-25,2025-06-30,Ufone,,1756.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2024-25,2025-06-30,Zong,,5018.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2025-26,2026-06-30,Jazz,,5859.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2025-26,2026-06-30,SCO,,109.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2025-26,2026-06-30,Telenor,,2542.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2025-26,2026-06-30,Total,,16372.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2025-26,2026-06-30,Ufone,,2097.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,annual,2025-26,2026-06-30,Zong,,5765.0,petabytes,,broadband/Annually/annual-mobile-data-usage.csv
+mobile_data_usage,monthly,Jan-26,2026-01-31,Jazz,,501701208.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jan-26,2026-01-31,SCO,,8753567.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jan-26,2026-01-31,Telenor,,191941720.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jan-26,2026-01-31,Total,,1384564505.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jan-26,2026-01-31,Ufone,,180323351.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jan-26,2026-01-31,Zong,,501844659.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Feb-26,2026-02-28,Jazz,,465613387.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Feb-26,2026-02-28,SCO,,8902705.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Feb-26,2026-02-28,Telenor,,206512277.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Feb-26,2026-02-28,Total,,1302546028.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Feb-26,2026-02-28,Ufone,,163238530.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Feb-26,2026-02-28,Zong,,458279129.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Mar-26,2026-03-31,Jazz,,546300820.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Mar-26,2026-03-31,SCO,,9270037.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Mar-26,2026-03-31,Telenor,,239929545.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Mar-26,2026-03-31,Total,,1520572577.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Mar-26,2026-03-31,Ufone,,193797508.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Mar-26,2026-03-31,Zong,,531274667.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Apr-26,2026-04-30,Jazz,,518822341.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Apr-26,2026-04-30,SCO,,9381348.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Apr-26,2026-04-30,Telenor,,220037781.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Apr-26,2026-04-30,Total,,1420547262.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Apr-26,2026-04-30,Ufone,,182400470.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Apr-26,2026-04-30,Zong,,489905322.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,May-26,2026-05-31,Jazz,,529048651.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,May-26,2026-05-31,SCO,,10581505.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,May-26,2026-05-31,Telenor,,229319758.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,May-26,2026-05-31,Total,,1462325132.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,May-26,2026-05-31,Ufone,,189113794.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,May-26,2026-05-31,Zong,,504261424.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jun-26,2026-06-30,Jazz,,507882800.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jun-26,2026-06-30,SCO,,6727691.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jun-26,2026-06-30,Telenor,,213558193.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jun-26,2026-06-30,Total,,1383353968.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jun-26,2026-06-30,Ufone,,179980110.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jun-26,2026-06-30,Zong,,475205174.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jul-26,2026-07-31,Jazz,,538099689.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jul-26,2026-07-31,SCO,,6698964.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jul-26,2026-07-31,Telenor,,225131873.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jul-26,2026-07-31,Total,,1456179813.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jul-26,2026-07-31,Ufone,,188256132.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Jul-26,2026-07-31,Zong,,497993155.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Aug-26,2026-08-31,Jazz,,545237580.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Aug-26,2026-08-31,SCO,,6858744.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Aug-26,2026-08-31,Telenor,,222536472.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Aug-26,2026-08-31,Total,,1449653905.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Aug-26,2026-08-31,Ufone,,186694422.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Aug-26,2026-08-31,Zong,,488326687.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Sep-26,2026-09-30,Jazz,,521876170.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Sep-26,2026-09-30,SCO,,8495015.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Sep-26,2026-09-30,Telenor,,,gigabytes,Merged into Ufone from Sep-26,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Sep-26,2026-09-30,Total,,1412564627.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Sep-26,2026-09-30,Ufone,,405637449.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Sep-26,2026-09-30,Zong,,476555993.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Oct-26,2026-10-31,Jazz,,544245748.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Oct-26,2026-10-31,SCO,,9392496.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Oct-26,2026-10-31,Telenor,,,gigabytes,Merged into Ufone from Sep-26,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Oct-26,2026-10-31,Total,,1457501729.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Oct-26,2026-10-31,Ufone,,419193303.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Oct-26,2026-10-31,Zong,,484670182.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Nov-26,2026-11-30,Jazz,,531190829.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Nov-26,2026-11-30,SCO,,9036373.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Nov-26,2026-11-30,Telenor,,,gigabytes,Merged into Ufone from Sep-26,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Nov-26,2026-11-30,Total,,1433961283.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Nov-26,2026-11-30,Ufone,,412602196.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_data_usage,monthly,Nov-26,2026-11-30,Zong,,481131885.0,gigabytes,,broadband/Monthly/monthly-mobile-data-usag.csv
+mobile_subscribers,annual,2018-19,2019-06-30,Jazz,,59470721.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2018-19,2019-06-30,SCO,,1256780.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2018-19,2019-06-30,Telenor,,44221147.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2018-19,2019-06-30,Total,,162278408.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2018-19,2019-06-30,Ufone,,22616449.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2018-19,2019-06-30,Zong,,34713311.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2019-20,2020-06-30,Jazz,,62808245.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2019-20,2020-06-30,SCO,,1290944.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2019-20,2020-06-30,Telenor,,45424353.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2019-20,2020-06-30,Total,,168559815.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2019-20,2020-06-30,Ufone,,22323713.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2019-20,2020-06-30,Zong,,36712560.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2020-21,2021-06-30,Jazz,,69792924.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2020-21,2021-06-30,SCO,,1560493.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2020-21,2021-06-30,Telenor,,49279306.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2020-21,2021-06-30,Total,,184249899.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2020-21,2021-06-30,Ufone,,23118277.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2020-21,2021-06-30,Zong,,40498899.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2021-22,2022-06-30,Jazz,,75466451.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2021-22,2022-06-30,SCO,,1658986.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2021-22,2022-06-30,Telenor,,49978275.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2021-22,2022-06-30,Total,,194580369.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2021-22,2022-06-30,Ufone,,23282996.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2021-22,2022-06-30,Zong,,44193661.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2022-23,2023-06-30,Jazz,,71334141.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2022-23,2023-06-30,SCO,,1676367.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2022-23,2023-06-30,Telenor,,46921677.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2022-23,2023-06-30,Total,,190948634.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2022-23,2023-06-30,Ufone,,24503956.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2022-23,2023-06-30,Zong,,46512493.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2023-24,2024-06-30,Jazz,,71363495.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2023-24,2024-06-30,SCO,,1817186.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2023-24,2024-06-30,Telenor,,44629312.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2023-24,2024-06-30,Total,,192538178.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2023-24,2024-06-30,Ufone,,25837203.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2023-24,2024-06-30,Zong,,48890982.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2024-25,2025-06-30,Jazz,,73839867.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2024-25,2025-06-30,SCO,,1937255.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2024-25,2025-06-30,Telenor,,43283858.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2024-25,2025-06-30,Total,,197804229.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2024-25,2025-06-30,Ufone,,26858916.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2024-25,2025-06-30,Zong,,51884333.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2025-26,2026-06-30,Jazz,,75421212.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2025-26,2026-06-30,SCO,,2178529.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2025-26,2026-06-30,Telenor,,44046436.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2025-26,2026-06-30,Total,,208057255.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2025-26,2026-06-30,Ufone,,30810942.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,annual,2025-26,2026-06-30,Zong,,55600136.0,subscribers,,cellular/annual/annual-mobile-cellular-s.csv
+mobile_subscribers,monthly,Dec-25,2025-12-31,Jazz,,73861653.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Dec-25,2025-12-31,SCO,,2094723.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Dec-25,2025-12-31,Telenor,,43048917.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Dec-25,2025-12-31,Total,,200555485.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Dec-25,2025-12-31,Ufone,,28408965.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Dec-25,2025-12-31,Zong,,53141227.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jan-26,2026-01-31,Jazz,,74191312.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jan-26,2026-01-31,SCO,,2104699.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jan-26,2026-01-31,Telenor,,43324659.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jan-26,2026-01-31,Total,,202575669.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jan-26,2026-01-31,Ufone,,29129992.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jan-26,2026-01-31,Zong,,53825007.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Feb-26,2026-02-28,Jazz,,74905106.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Feb-26,2026-02-28,SCO,,2131125.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Feb-26,2026-02-28,Telenor,,43813979.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Feb-26,2026-02-28,Total,,204771173.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Feb-26,2026-02-28,Ufone,,29544992.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Feb-26,2026-02-28,Zong,,54375971.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Mar-26,2026-03-31,Jazz,,74858177.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Mar-26,2026-03-31,SCO,,2141256.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Mar-26,2026-03-31,Telenor,,43786513.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Mar-26,2026-03-31,Total,,204755596.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Mar-26,2026-03-31,Ufone,,29777020.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Mar-26,2026-03-31,Zong,,54192630.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Apr-26,2026-04-30,Jazz,,75081575.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Apr-26,2026-04-30,SCO,,2156055.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Apr-26,2026-04-30,Telenor,,43868222.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Apr-26,2026-04-30,Total,,205689662.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Apr-26,2026-04-30,Ufone,,29908672.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Apr-26,2026-04-30,Zong,,54675138.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,May-26,2026-05-31,Jazz,,75021742.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,May-26,2026-05-31,SCO,,2170051.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,May-26,2026-05-31,Telenor,,43790778.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,May-26,2026-05-31,Total,,206008479.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,May-26,2026-05-31,Ufone,,30186460.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,May-26,2026-05-31,Zong,,54839448.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jun-26,2026-06-30,Jazz,,75421212.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jun-26,2026-06-30,SCO,,2178529.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jun-26,2026-06-30,Telenor,,44046436.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jun-26,2026-06-30,Total,,208057255.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jun-26,2026-06-30,Ufone,,30810942.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jun-26,2026-06-30,Zong,,55600136.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jul-26,2026-07-31,Jazz,,75960362.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jul-26,2026-07-31,SCO,,2196909.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jul-26,2026-07-31,Telenor,,44325040.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jul-26,2026-07-31,Total,,210456195.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jul-26,2026-07-31,Ufone,,31499193.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Jul-26,2026-07-31,Zong,,56474691.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Aug-26,2026-08-31,Jazz,,76303155.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Aug-26,2026-08-31,SCO,,2123734.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Aug-26,2026-08-31,Telenor,,44304611.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Aug-26,2026-08-31,Total,,211172682.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Aug-26,2026-08-31,Ufone,,31789597.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Aug-26,2026-08-31,Zong,,56651585.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Sep-26,2026-09-30,Jazz,,76439316.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Sep-26,2026-09-30,SCO,,2120527.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Sep-26,2026-09-30,Telenor,,,subscribers,Merged into Ufone from Sep-26,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Sep-26,2026-09-30,Total,,211469441.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Sep-26,2026-09-30,Ufone,,76287633.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Sep-26,2026-09-30,Zong,,56621965.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Oct-26,2026-10-31,Jazz,,77251725.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Oct-26,2026-10-31,SCO,,2103739.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Oct-26,2026-10-31,Telenor,,,subscribers,Merged into Ufone from Sep-26,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Oct-26,2026-10-31,Total,,212465412.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Oct-26,2026-10-31,Ufone,,76555704.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Oct-26,2026-10-31,Zong,,56554244.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Nov-26,2026-11-30,Jazz,,77592580.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Nov-26,2026-11-30,SCO,,2120529.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Nov-26,2026-11-30,Telenor,,,subscribers,Merged into Ufone from Sep-26,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Nov-26,2026-11-30,Total,,213278649.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Nov-26,2026-11-30,Ufone,,76761575.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers,monthly,Nov-26,2026-11-30,Zong,,56803965.0,subscribers,,cellular/monthly/monthly-mobile-cellular.csv
+mobile_subscribers_ajk_gb,annual,2018-19,2019-06-30,Jazz,,0.38,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2018-19,2019-06-30,SCO,,1.26,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2018-19,2019-06-30,Telenor,,1.7,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2018-19,2019-06-30,Total,,4.46,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2018-19,2019-06-30,Ufone,,0.21,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2018-19,2019-06-30,Zong,,0.93,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2019-20,2020-06-30,Jazz,,0.41,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2019-20,2020-06-30,SCO,,1.29,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2019-20,2020-06-30,Telenor,,2.21,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2019-20,2020-06-30,Total,,5.09,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2019-20,2020-06-30,Ufone,,0.18,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2019-20,2020-06-30,Zong,,1.0,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2020-21,2021-06-30,Jazz,,0.49,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2020-21,2021-06-30,SCO,,1.56,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2020-21,2021-06-30,Telenor,,2.34,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2020-21,2021-06-30,Total,,5.61,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2020-21,2021-06-30,Ufone,,0.18,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2020-21,2021-06-30,Zong,,1.04,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2021-22,2022-06-30,Jazz,,0.46,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2021-22,2022-06-30,SCO,,1.66,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2021-22,2022-06-30,Telenor,,2.4,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2021-22,2022-06-30,Total,,5.88,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2021-22,2022-06-30,Ufone,,0.2,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2021-22,2022-06-30,Zong,,1.15,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2022-23,2023-06-30,Jazz,,0.63,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2022-23,2023-06-30,SCO,,1.67,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2022-23,2023-06-30,Telenor,,2.34,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2022-23,2023-06-30,Total,,6.09,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2022-23,2023-06-30,Ufone,,0.23,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2022-23,2023-06-30,Zong,,1.2,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2023-24,2024-06-30,Jazz,,0.4,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2023-24,2024-06-30,SCO,,1.8,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2023-24,2024-06-30,Telenor,,2.4,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2023-24,2024-06-30,Total,,6.2,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2023-24,2024-06-30,Ufone,,0.3,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2023-24,2024-06-30,Zong,,1.3,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2024-25,2025-06-30,Jazz,,0.36,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2024-25,2025-06-30,SCO,,1.94,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2024-25,2025-06-30,Telenor,,2.35,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2024-25,2025-06-30,Total,,6.38,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2024-25,2025-06-30,Ufone,,0.33,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2024-25,2025-06-30,Zong,,1.41,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2025-26,2026-06-30,Jazz,,0.34,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2025-26,2026-06-30,SCO,,2.18,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2025-26,2026-06-30,Telenor,,2.09,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2025-26,2026-06-30,Total,,6.31,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2025-26,2026-06-30,Ufone,,0.32,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,annual,2025-26,2026-06-30,Zong,,1.37,million subscribers,,cellular/annual/annual-mobile-cellular-s (1).csv
+mobile_subscribers_ajk_gb,monthly,Dec-25,2025-12-31,Jazz,,0.33,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Dec-25,2025-12-31,SCO,,2.09,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Dec-25,2025-12-31,Telenor,,2.18,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Dec-25,2025-12-31,Total,,6.25,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Dec-25,2025-12-31,Ufone,,0.3,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Dec-25,2025-12-31,Zong,,1.35,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jan-26,2026-01-31,Jazz,,0.34,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jan-26,2026-01-31,SCO,,2.1,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jan-26,2026-01-31,Telenor,,2.15,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jan-26,2026-01-31,Total,,6.21,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jan-26,2026-01-31,Ufone,,0.29,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jan-26,2026-01-31,Zong,,1.33,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Feb-26,2026-02-28,Jazz,,0.34,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Feb-26,2026-02-28,SCO,,2.13,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Feb-26,2026-02-28,Telenor,,2.17,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Feb-26,2026-02-28,Total,,6.28,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Feb-26,2026-02-28,Ufone,,0.3,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Feb-26,2026-02-28,Zong,,1.34,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Mar-26,2026-03-31,Jazz,,0.33,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Mar-26,2026-03-31,SCO,,2.14,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Mar-26,2026-03-31,Telenor,,2.23,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Mar-26,2026-03-31,Total,,6.4,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Mar-26,2026-03-31,Ufone,,0.31,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Mar-26,2026-03-31,Zong,,1.39,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Apr-26,2026-04-30,Jazz,,0.33,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Apr-26,2026-04-30,SCO,,2.16,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Apr-26,2026-04-30,Telenor,,2.25,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Apr-26,2026-04-30,Total,,6.46,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Apr-26,2026-04-30,Ufone,,0.32,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Apr-26,2026-04-30,Zong,,1.4,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,May-26,2026-05-31,Jazz,,0.33,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,May-26,2026-05-31,SCO,,2.17,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,May-26,2026-05-31,Telenor,,2.3,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,May-26,2026-05-31,Total,,6.58,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,May-26,2026-05-31,Ufone,,0.35,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,May-26,2026-05-31,Zong,,1.42,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jun-26,2026-06-30,Jazz,,0.34,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jun-26,2026-06-30,SCO,,2.18,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jun-26,2026-06-30,Telenor,,2.09,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jun-26,2026-06-30,Total,,6.31,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jun-26,2026-06-30,Ufone,,0.32,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jun-26,2026-06-30,Zong,,1.37,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jul-26,2026-07-31,Jazz,,0.35,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jul-26,2026-07-31,SCO,,2.2,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jul-26,2026-07-31,Telenor,,1.95,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jul-26,2026-07-31,Total,,6.15,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jul-26,2026-07-31,Ufone,,0.32,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Jul-26,2026-07-31,Zong,,1.33,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Aug-26,2026-08-31,Jazz,,0.26,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Aug-26,2026-08-31,SCO,,2.12,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Aug-26,2026-08-31,Telenor,,1.73,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Aug-26,2026-08-31,Total,,5.68,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Aug-26,2026-08-31,Ufone,,0.29,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Aug-26,2026-08-31,Zong,,1.27,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Sep-26,2026-09-30,Jazz,,0.26,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Sep-26,2026-09-30,SCO,,2.12,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Sep-26,2026-09-30,Telenor,,,million subscribers,Merged into Ufone from Sep-26,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Sep-26,2026-09-30,Total,,5.76,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Sep-26,2026-09-30,Ufone,,2.09,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Sep-26,2026-09-30,Zong,,1.29,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Oct-26,2026-10-31,Jazz,,0.27,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Oct-26,2026-10-31,SCO,,2.1,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Oct-26,2026-10-31,Telenor,,,million subscribers,Merged into Ufone from Sep-26,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Oct-26,2026-10-31,Total,,5.89,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Oct-26,2026-10-31,Ufone,,2.21,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Oct-26,2026-10-31,Zong,,1.3,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Nov-26,2026-11-30,Jazz,,0.25,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Nov-26,2026-11-30,SCO,,2.12,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Nov-26,2026-11-30,Telenor,,,million subscribers,Merged into Ufone from Sep-26,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Nov-26,2026-11-30,Total,,6.0,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Nov-26,2026-11-30,Ufone,,2.32,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+mobile_subscribers_ajk_gb,monthly,Nov-26,2026-11-30,Zong,,1.31,million subscribers,,cellular/monthly/monthly-mobile-cellular (1).csv
+wireless_local_loop_subscribers,annual,2018-19,2019-06-30,Others,,48457.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2018-19,2019-06-30,PTCL,,30448.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2018-19,2019-06-30,SCO,,8723.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2018-19,2019-06-30,Total,,112148.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2018-19,2019-06-30,Wateen,,24520.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2019-20,2020-06-30,Others,,1032.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2019-20,2020-06-30,PTCL,,30454.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2019-20,2020-06-30,SCO,,5984.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2019-20,2020-06-30,Total,,62827.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2019-20,2020-06-30,Wateen,,25357.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2020-21,2021-06-30,Others,,481.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2020-21,2021-06-30,PTCL,,30454.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2020-21,2021-06-30,SCO,,3996.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2020-21,2021-06-30,Total,,59980.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2020-21,2021-06-30,Wateen,,25049.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2021-22,2022-06-30,Others,,492.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2021-22,2022-06-30,PTCL,,30454.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2021-22,2022-06-30,SCO,,2730.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2021-22,2022-06-30,Total,,60218.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2021-22,2022-06-30,Wateen,,26542.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2022-23,2023-06-30,Others,,388.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2022-23,2023-06-30,PTCL,,30454.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2022-23,2023-06-30,SCO,,2730.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2022-23,2023-06-30,Total,,61611.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2022-23,2023-06-30,Wateen,,28039.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2023-24,2024-06-30,Others,,711.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2023-24,2024-06-30,PTCL,,30454.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2023-24,2024-06-30,SCO,,2730.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2023-24,2024-06-30,Total,,60733.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv
+wireless_local_loop_subscribers,annual,2023-24,2024-06-30,Wateen,,26838.0,subscribers,,WLL/Annual/annual-wll-subscribers.csv

@@ -1,0 +1,14 @@
+# Large PTA reports: too big for GitHub, and free to download from pta.gov.pk
+raw data/PTA/Annual reports/
+
+# Private planning notes
+project research/
+
+# Files created automatically
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.DS_Store
+Thumbs.db

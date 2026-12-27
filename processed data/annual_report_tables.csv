@@ -1,0 +1,32 @@
+source,page,annex,metric,unit,entity,2021-22,2022-23,2023-24,2024-25,2025-26
+PTA AR 2025-26,134,7,telecom_revenue,PKR million,CMO,480662,529127,614084,774883,847551
+PTA AR 2025-26,134,7,telecom_revenue,PKR million,FLL,103692,118770,128193,141441,163895
+PTA AR 2025-26,134,7,telecom_revenue,PKR million,CVAS,25823,28572,34177,37690,35497
+PTA AR 2025-26,134,7,telecom_revenue,PKR million,LDI,50542,65670,87079,107920,120531
+PTA AR 2025-26,134,7,telecom_revenue,PKR million,TIP/TTP,56024,74652,93506,98886,121593
+PTA AR 2025-26,134,7,telecom_revenue,PKR million,Total,716743,816791,957038,1160820,1289067
+PTA AR 2025-26,134,8,mobile_revenue,PKR million,Jazz,205869,224887,265531,340861,357070
+PTA AR 2025-26,134,8,mobile_revenue,PKR million,Ufone,57048,66473,85550,106305,120665
+PTA AR 2025-26,134,8,mobile_revenue,PKR million,Zong,111870,127137,147218,184860,209063
+PTA AR 2025-26,134,8,mobile_revenue,PKR million,Telenor,103073,108375,113529,137986,153136
+PTA AR 2025-26,134,8,mobile_revenue,PKR million,SCO,2802,2255,2255,4871,7617
+PTA AR 2025-26,134,8,mobile_revenue,PKR million,Total,480662,529127,614084,774883,847551
+PTA AR 2025-26,134,9,mobile_arpu,PKR per month,Jazz,234,254,312,392,402
+PTA AR 2025-26,134,9,mobile_arpu,PKR per month,Ufone,207,233,281,335,352
+PTA AR 2025-26,134,9,mobile_arpu,PKR per month,Zong,214,232,258,304,326
+PTA AR 2025-26,134,9,mobile_arpu,PKR per month,Telenor,173,187,210,263,293
+PTA AR 2025-26,134,9,mobile_arpu,PKR per month,Total,212,229,270,332,349
+PTA AR 2025-26,133,5,telecom_investment,USD million,CMO,1175,396,431,555,1021.4
+PTA AR 2025-26,133,5,telecom_investment,USD million,FLL/CVAS,318,224,266,239,633.9
+PTA AR 2025-26,133,5,telecom_investment,USD million,LDI,24,17,13,14,12.5
+PTA AR 2025-26,133,5,telecom_investment,USD million,TTP/TIP,140,133,56,33,33.1
+PTA AR 2025-26,133,5,telecom_investment,USD million,Total,1657,770,766,841,1700.9
+PTA AR 2025-26,134,6,telecom_fdi,USD million,Inflow,175.0,58.0,46.0,97.1,65.7
+PTA AR 2025-26,134,6,telecom_fdi,USD million,Outflow,198.0,280.0,90.0,228.1,565.5
+PTA AR 2025-26,133,2,exchequer_contribution,PKR billion,Total,329,341,336,403,428
+PTA AR 2025-26,136,15,cell_sites,count,4G,47759,50359,53245,56694,59023
+PTA AR 2025-26,136,15,cell_sites,count,Total,51768,53581,55777,58423,60878
+PTA AR 2025-26,136,16,data_usage,petabytes,Mobile,8970,10850,13021,14153,16372
+PTA AR 2025-26,136,16,data_usage,petabytes,Fixed (estimated),7280,9385,12120,13574,14931
+PTA AR 2025-26,31,infographic,revenue_per_gb,PKR per GB,Mobile broadband,26.9,25.5,26.6,29.0,30.2
+PBS Monthly Review June 2025 and June 2026,Table 1.1,-,cpi_avg_inflation,percent,National,,29.18,23.41,4.49,7.05
